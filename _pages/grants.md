@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /grants/
-title: awards and grants
+title: awards
 description:
 nav: true
 nav_order: 5
