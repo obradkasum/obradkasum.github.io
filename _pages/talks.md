@@ -7,6 +7,12 @@ nav: true
 nav_order: 4
 ---
 <dl>
+<dt>Rank Berkeley Cardinals</dt>
+<dd>December 2026<br>
+    <a href = "https://www.mi.sanu.ac.rs/novi_sajt/research/conferences/logic_meeting/">Logic Meeting on the Occasion of Predrag Tanović's Retirement</a><br>
+    Mathematical Institute of the Serbian Academy of Sciences and Arts<br>
+    <a href = "/assets/pdf/Talks/2026-12-12%20Logic%20Meeting/Slides.pdf">Slides</a></dd>
+
 <dt>Chang-plus Model as a Model of Determinacy</dt>
 <dd>June 2026<br>
     Simons Semester -- Gödel's Program<br>
