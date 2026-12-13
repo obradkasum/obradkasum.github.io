@@ -17,7 +17,7 @@ nav_order: 4
 <dd>June 2026<br>
     Simons Semester -- Gödel's Program<br>
     Mathematical Institute of the Polish Academy of Sciences<br>
-    <a href = "/assets/pdf/Będlewo_2026.pdf">Notes</a></dd>
+    <a href = "https://www.youtube.com/watch?v=CPEBtOKmdqc">Video I</a>, <a href = "https://www.youtube.com/watch?v=AlUZJPy79FI">Video II</a>, <a href = "/assets/pdf/Będlewo_2026.pdf">Notes</a></dd>
     
 <dt>What can we say about the collection of all models of the Axiom of Determinacy?</dt>
 <dd>February 2026<br>
