@@ -4,7 +4,7 @@ permalink: /education/
 title: education
 description:
 nav: true
-nav_order: 1
+nav_order: 2
 ---
 <dl>
 <dt>2021-2025 PhD in Mathematical Logic and Foundations of Computer Science</dt>

@@ -4,7 +4,7 @@ permalink: /work/
 title: work
 description:
 nav: true
-nav_order: 2
+nav_order: 1
 ---
 <dl>
 <dt>2026-2029 Charles B. Morrey, Jr. Math Fellow</dt>
