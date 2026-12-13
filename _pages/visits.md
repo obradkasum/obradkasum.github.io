@@ -8,6 +8,9 @@ nav_order: 8
 ---
 <h1>workshops</h1>
 <dl>
+    <dt>2026 <a href="https://aimath.org/workshops/logicinner/">Generalized Logics and Inner Models</a></dt>
+    <dd>American Institute of Mathematics (AIM), Pasadena (USA)</dd>
+
     <dt>2025 <a href="https://conferences.cirm-math.fr/3332.html">XVIII International Luminy Workshop in Set Theory</a></dt>
     <dd>Centre International de Rencontres Mathématiques (CIRM), Marseille (France)</dd>
 
