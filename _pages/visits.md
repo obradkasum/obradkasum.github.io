@@ -32,6 +32,9 @@ nav_order: 8
 
 <h1>conferences</h1>
 <dl>
+    <dt>2026 <a href="https://www.mi.sanu.ac.rs/novi_sajt/research/conferences/logic_meeting/">Logic Meeting on the Occasion of Predrag Tanović's Retirement</a></dt>
+    <dd>Mathematical Institute of the Serbian Academy of Sciences and Arts, Belgrade (Serbia)</dd>
+
     <dt>2026 <a href="https://www.math.cmu.edu/users/jcumming/irvine_set_theory_2026/">Conference on Large Cardinals, Forcing, and Related Topics</a></dt>
     <dd>University of California, Irvine (USA)</dd>
 
