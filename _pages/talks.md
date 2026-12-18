@@ -7,6 +7,12 @@ nav: true
 nav_order: 4
 ---
 <dl>
+<dt>Модели теорије скупова</dt>
+<dd>December 2026<br>
+    <a href = "https://aml.matf.bg.ac.rs/?str=seminar">Seminar on Algebra, Logic and Number Theory</a><br>
+    Faculty of Mathematics, University of Belgrade<br>
+    <a href = "/assets/pdf/Talks/2026-12-17%20MATF/Beograd_2026.pdf">Outline</a></dd>
+
 <dt>Rank Berkeley Cardinals</dt>
 <dd>December 2026<br>
     <a href = "https://www.mi.sanu.ac.rs/novi_sajt/research/conferences/logic_meeting/">Logic Meeting on the Occasion of Predrag Tanović's Retirement</a><br>
@@ -17,13 +23,13 @@ nav_order: 4
 <dd>June 2026<br>
     Simons Semester -- Gödel's Program<br>
     Mathematical Institute of the Polish Academy of Sciences<br>
-    <a href = "https://www.youtube.com/watch?v=DAjS2twLx_U">Video</a>, <a href = "/assets/pdf/Варшава_2026.pdf">Notes</a></dd>
+    <a href = "https://www.youtube.com/watch?v=DAjS2twLx_U">Video</a>, <a href = "/assets/pdf/Варшава_2026.pdf">Outline</a></dd>
 
 <dt>Forçability Problem (Tutorial)</dt>
 <dd>June 2026<br>
     Simons Semester -- Gödel's Program<br>
     Mathematical Institute of the Polish Academy of Sciences<br>
-    <a href = "https://www.youtube.com/watch?v=CPEBtOKmdqc">Video I</a>, <a href = "https://www.youtube.com/watch?v=AlUZJPy79FI">Video II</a>, <a href = "/assets/pdf/Będlewo_2026.pdf">Notes</a></dd>
+    <a href = "https://www.youtube.com/watch?v=CPEBtOKmdqc">Video I</a>, <a href = "https://www.youtube.com/watch?v=AlUZJPy79FI">Video II</a>, <a href = "/assets/pdf/Będlewo_2026.pdf">Outline</a></dd>
     
 <dt>What can we say about the collection of all models of the Axiom of Determinacy?</dt>
 <dd>February 2026<br>
@@ -134,16 +140,16 @@ nav_order: 4
   <dt>The \((\omega + 1)\)-iterability of \(V\)</dt>
   <dd>Mathematical Institute of the Polish Academy of Sciences, Gdańsk (Poland)<br>
   Spring 2025<br>
-  <a href="/assets/pdf/Gdansk_Lectures.pdf">Notes</a></dd>
+  <a href="/assets/pdf/Gdansk_Lectures.pdf">Outline</a></dd>
     
   <dt>Generic \(\Sigma^2_1\)-maximality</dt>
   <dd>University of Helsinki (Finland)<br>
   Spring 2025<br>
-  <a href="/assets/pdf/My%20website/Kasum.%20Generic%20Sigma%5E2_1-maximality.pdf">Notes</a></dd>
+  <a href="/assets/pdf/My%20website/Kasum.%20Generic%20Sigma%5E2_1-maximality.pdf">Outline</a></dd>
     
   <dt>Stationary Tower Forcing</dt>
   <dd>Université Paris Cité (France)<br>
   Fall 2021<br>
-  <a href="/assets/pdf/My%20website/Kasum.%20Stationary%20Tower%20Forcing.pdf">Notes</a></dd>
+  <a href="/assets/pdf/My%20website/Kasum.%20Stationary%20Tower%20Forcing.pdf">Outline</a></dd>
 </dl>
 
